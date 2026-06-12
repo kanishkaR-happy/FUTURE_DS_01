@@ -68,8 +68,8 @@ The most profitable region identified from the analysis is:
 
 United Kingdom
 
-**Key observations:
-**
+Key observations:
+
 The United Kingdom contributes the largest share of total sales revenue.
 
 Revenue from the UK significantly exceeds that of other countries.
@@ -93,8 +93,8 @@ Strengthening customer retention strategies.
 
 These actions can help improve revenue growth and business performance.
 
-**Key Insights
-**
+**Key Insights**
+
 The United Kingdom generates the highest revenue among all countries.
 
 A small group of products contributes a large percentage of total sales.
@@ -105,12 +105,12 @@ Revenue is concentrated in a few high-performing regions.
 
 Top-selling products have a significant impact on overall business success.
 
-Dashboard overview
+**Dashboard overview**
 <img width="1080" height="743" alt="WhatsApp Image 2026-06-12 at 7 11 52 PM" src="https://github.com/user-attachments/assets/386d02a2-254c-4a68-9763-ead5fe86b160" />
 
 
-**Project Outcome
-**
+**Project Outcome**
+
 This project demonstrates the complete data analytics workflow, including data cleaning, transformation, visualization, and business insight generation using Excel and Power BI. The resulting dashboard enables stakeholders to monitor performance, identify opportunities, and make informed strategic decisions.
 Country Filter
 
