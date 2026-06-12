@@ -7,6 +7,11 @@ Analyzed business sales data to identify revenue trends, top-selling products, h
 
 This project analyzes online retail sales data using Excel and Power BI to identify revenue trends, top-performing products, customer activity, and regional sales performance. The objective is to transform raw sales data into meaningful business insights that support data-driven decision-making.
 
+**Tools Used**
+
+Excel for data cleaning
+Power BI for the visualisation process
+
 **Dashboard Visuals**
 
 KPI Cards
